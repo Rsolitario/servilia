@@ -1,0 +1,25 @@
+# dependencias
+node_modules/
+
+# build de Next.js
+.next/ 
+out/
+build/
+content/
+scripts/
+skills/
+style*.*
+
+# entorno (nunca subir secretos)
+.env
+.env.*
+!.env.example
+
+# artefactos y material de trabajo
+*.tsbuildinfo
+*.log
+screenshots/
+.freebuff/
+.DS_Store
+*.txt
+/*.jpg

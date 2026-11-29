@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-servilia-dark antialiased selection:bg-servilia-yellow selection:text-servilia-dark;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+@layer components {
+  .bento-card {
+    @apply bg-servilia-gray/60 text-servilia-dark border border-black/10 rounded-3xl p-8 transition-all duration-300 hover:shadow-bento hover:border-servilia-blue/30;
+  }
+}
